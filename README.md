@@ -6,11 +6,13 @@ Can someone with a background in software sales help advance an open problem? I 
 
 ## Start with the mathematics
 
-**Can 30 unit squares fit inside a square with side length less than six?** Each small square can rotate independently. A grid fits at six. Our latest proposal would rule out side lengths through 5.8952. The exact minimum remains open.
+**Can 30 unit squares fit inside a square with side length less than six?** Each small square can rotate independently. A grid fits at six. On 13 December 2026, the Squares Project confirmed our improved lower bound. **The side length must exceed 5.8952.** Whether any arrangement fits below six remains open.
 
-[Research and verification files](https://github.com/davidpark7500-code/frontier-square-packing/tree/52a0b8df4945cc674db7264ab1a7dd12ae225230) · [Independent review request](https://github.com/jlevy/squares/issues/1226) · [Squares Project case register](https://squaremath.org/cases/30.html)
+[Confirmed result T-394](https://squaremath.org/cases/30.html) · [Independent review](https://github.com/jlevy/squares/blob/2fd815a43c14283e21611a7ca05f268ae6b578a8/docs/project/reviews/review-2026-12-13-park-1226-n30-lower.md) · [Confirmation on issue 1226](https://github.com/jlevy/squares/issues/1226#issuecomment-7682247224)
 
-The two proposed lower bounds are awaiting independent verification. A successful local run checks the implementation against its inputs. Reviewers still need to assess the argument and the assumptions behind it.
+Building on Hiroaki Hosono and Joost de Winter, we raised the verified lower bound from 5.89339001 to 5.8952. I initiated and directed the research. ChatGPT developed the arguments and verification programs. The Squares Project used Gemini to build a separate checker before reading our code. It verified all 4,473 angle intervals in Revision 2.
+
+[Research files and reproduction instructions](https://github.com/davidpark7500-code/frontier-square-packing)
 
 ## Other investigations
 
