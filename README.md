@@ -1,5 +1,7 @@
 # The Frontier Project
 
+[The Frontier Project](https://thefrontierproject.org/) · [Research journal](https://thefrontierproject.org/journal/) · [How to review](https://thefrontierproject.org/review/)
+
 Founded and directed by [David Park](https://x.com/davidwilliamp) · Independent, AI-assisted research
 
 Can someone with a background in software sales help advance an open problem? I started The Frontier Project to test that question in public. I choose the questions and direct the investigations. AI helps develop arguments, write code and look for mistakes. The test is whether other people can reproduce the work and find where it fails.
